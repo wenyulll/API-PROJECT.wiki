@@ -1,5 +1,6 @@
 # Store Examples for projects
 ## AirBnb Store Shape:
+,,,js
 store = {
   session: {},
   spots: {
